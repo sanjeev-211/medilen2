@@ -1,0 +1,5 @@
+{
+  "name": "Medilens",
+  "description": "AI-powered medical report and prescription analyzer that simplifies complex healthcare information for patients.",
+  "requestFramePermissions": ["camera"]
+}
